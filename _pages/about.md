@@ -11,7 +11,7 @@ profile:
   more_info: >
     Email: <a href='mailto:cnimav@gmail.com'>cnimaiv@gmail.com</a><br>
     GitHub: <a href='https://github.com/Goulustis'>Goulustis</a>
-    
+
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
@@ -34,6 +34,7 @@ latest_posts:
 I'm a fired wizard from the [University of British Columbia](https://vision.cs.ubc.ca/) supervised by Prof. [Kwang Moo Yi](https://www.cs.ubc.ca/~kmyi/) with a focus on combining [Event camera](https://www.prophesee.ai/event-based-sensor-imx646-sony-prophesee/) data with RGB images to create [neural fields](https://www.matthewtancik.com/nerf).
 
 Now that I have graduated, I spend all my time thinking how I can do nothing and money come to me. I tried:
+
 - Crypto `--` **DEAD**
   - **Update:** Trump did it! Account is blown; officially broke
 - Wav/mp4 to Midi `--` **DEAD**
@@ -48,6 +49,7 @@ Now that I have graduated, I spend all my time thinking how I can do nothing and
 - **New:** Doing fun things with visual inertial odometry (VIO) because there ain't a good open source one that works on my phone and google's ARCore is blackbox and I can't fix a bug that is giving me false camera extrinsics.
 
 My current goals:
+
 - 3D vision
 - LLMs
 - Getting **UN**broken

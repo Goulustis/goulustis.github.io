@@ -9,6 +9,7 @@ thumbnail: assets/img/12.jpg
 ---
 
 # Introduction
+
 This is a tutorial on how to setup the ssl certification to enable https for a website
 
 #### **Step1 - Setup DNS Forwarding**
@@ -27,6 +28,7 @@ Add direct forwarding to DNS. Here we use `agent` as example. We add a subdomain
 </div>
 
 #### **Step2 - Initial nginx setup**
+
 After nginx installation, in the directory `/etc/nginx/conf.d`, create `agent.quant-speed.com.conf` with
 
 ```
@@ -55,6 +57,7 @@ check if the config is correct with `nginx -t`
 restart to check if it works `sudo systemctl restart nginx` or `nginx -s reload`
 
 #### **Step3 - Setup SSL**
+
 Install acme.sh
 
 ```bash
@@ -64,6 +67,7 @@ cd ./acme.sh
 ```
 
 Make a directory for acme to challenge
+
 ```bash
 # Create directory and set owner to www-data (recommended)
 sudo mkdir -p /var/www/letsencrypt
@@ -72,11 +76,13 @@ sudo chmod -R 755 /var/www/letsencrypt
 ```
 
 Create directory for SSL certificates
+
 ```bash
 sudo mkdir -p /etc/nginx/tls/agent
 ```
 
 Apply for the SSL
+
 ```bash
 # change `agent.quant-speed.com` to target url
 # After installation, acme.sh is typically at ~/.acme.sh/acme.sh
@@ -84,6 +90,7 @@ Apply for the SSL
 ```
 
 It is a success if you see:
+
 ```
 /gT2UalfrnC37aJu0bHy1BWQgGy2uuI2KDAjBgNVHREEHDAaghh4aWFvdGFpLnRh
 bmdsZWR1cC1haS5jb20wCgYIKoZIzj0EAwMDaQAwZgIxAP/pcT9+4yh/IVfYoZ66
@@ -93,9 +100,9 @@ AfBade7OOyXxEsAwCIzairGq2jMSzZGhiTT3vvyZ4DuV/9dd+g==
 ```
 
 Install the key. Critical Notes
+
 - **update agent.quant-speed.com to target url**
 - **that `agent` in `--fullchain-file`**
-
 
 ```bash
 ~/.acme.sh/acme.sh --install-cert -d agent.quant-speed.com \
@@ -115,13 +122,13 @@ Update `/etc/nginx/conf.d/agent.quant-speed.com.conf` to redirect HTTP to HTTPS 
 server {
     listen 80;
     server_name agent.quant-speed.com;
-    
+
     # Allow Let's Encrypt to verify domain ownership (needed for renewals)
     location ^~ /.well-known/acme-challenge/ {
         root /var/www/letsencrypt;
         try_files $uri =404;
     }
-    
+
     # Redirect all other HTTP traffic to HTTPS
     location / {
         return 301 https://$server_name$request_uri;
@@ -130,7 +137,7 @@ server {
 
 # HTTPS server block
 server {
-    listen 443 ssl http2;                                   # HTTPS 
+    listen 443 ssl http2;                                   # HTTPS
     server_name agent.quant-speed.com;                      # update to target url
 
     # SSL certificate paths

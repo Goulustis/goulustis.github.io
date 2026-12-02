@@ -4,7 +4,7 @@
 
 title: Matthew Tang # the website title (if blank, full name will be used instead)
 first_name: Matthew
-middle_name: 
+middle_name:
 last_name: Tang
 contact_note: >
 # leaving this empty
@@ -50,7 +50,7 @@ rss_icon: true
 
 navbar_fixed: true
 footer_fixed: true
-search_enabled: true      # enable search feature
+search_enabled: true # enable search feature
 socials_in_search: false
 bib_search: false
 
@@ -123,7 +123,8 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources: null
+external_sources:
+  null
   # - name: medium.com
   #   rss_url: https://medium.com/@al-folio/feed
   # - name: Google Blog
@@ -178,14 +179,8 @@ kramdown:
 
 # Includes & excludes
 # "_scripts" This is for search
-include: ["_scripts",
-          "_pages/about.md",
-          "_pages/projects.md",
-          "_pages/blog.md",
-          "_pages/useful_links.md",
-          "_pages/todos.md",
-          "_pages/interesting_reads.md"
-          ]
+include:
+  ["_scripts", "_pages/about.md", "_pages/projects.md", "_pages/blog.md", "_pages/useful_links.md", "_pages/todos.md", "_pages/interesting_reads.md"]
 exclude:
   - bin/
   - CONTRIBUTING.md
@@ -208,7 +203,6 @@ exclude:
   - vendor
   - _bibliography/
   - archived/
-
 
 keep_files:
   - CNAME

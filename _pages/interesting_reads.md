@@ -5,7 +5,9 @@ permalink: /interesting_reads/
 nav: true
 nav_order: 9
 ---
+
 ### Books
+
 - [Strategy Safari](https://www.goodreads.com/book/show/134254.Strategy_Safari) - Sales book
 - [The innovator's dilema](https://www.goodreads.com/book/show/2615.The_Innovator_s_Dilemma) - one of the best analysis of innovation I've read
 - [blitzscaling](https://www.blitzscaling.com/) - scaling company fast
@@ -14,6 +16,7 @@ nav_order: 9
 - [Beat the market](https://www.edwardothorp.com/books/beat-the-market/)
 
 ### Books To Read
+
 - [Insanely Simple](https://www.goodreads.com/book/show/13383957-insanely-simple)
 - [Why We Get Sick](https://www.goodreads.com/book/show/49207255-why-we-get-sick) - book on insulin
 - [Noise: A Flaw in Human Judgment](https://www.goodreads.com/en/book/show/55339408-noise)
@@ -22,6 +25,7 @@ nav_order: 9
 - [The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence](https://www.goodreads.com/book/show/241434373-the-infinity-machine?ref=rae_17)
 
 ### Blogs/Posts
+
 - [Michael Black's tips on writing paper](https://perceiving-systems.blog/en/post/writing-a-good-scientific-paper)
 - [Steering LLms via activatings](https://huggingface.co/spaces/dlouapre/eiffel-tower-llama) - Unsupervised learning of semantics of layer activations steering model behaviors
 - [On the Biology of LLMs](https://transformer-circuits.pub/2025/attribution-graphs/biology.html#structure)
@@ -31,6 +35,7 @@ nav_order: 9
 - [harness as task decomposer](https://alexzhang13.github.io/blog/2026/harness/)
 
 ### Papers
+
 - [Anthropic's Claude solving a fancy math problem](https://drchangliu.github.io/ClaudeCycles.html)
 - [FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models](https://matankleiner.github.io/flowedit/#comfy) - better trajectory modifying an element in the image
 - [Paints-UNDO](https://github.com/lllyasviel/Paints-UNDO) - given a image, create the steps that can makes the image; no paper unfortunately

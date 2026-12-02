@@ -9,7 +9,7 @@ thumbnail: assets/img/terminal.png
 ---
 
 Create a public-private keypair instead of typing your password each time:
-On your local machine (linux/cygwin...):  
+On your local machine (linux/cygwin...):
 
 ```bash
 ssh-keygen -t rsa

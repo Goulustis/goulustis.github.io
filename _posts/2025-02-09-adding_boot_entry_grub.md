@@ -18,7 +18,9 @@ menuentry "Windows Boot Manager 2" {
     chainloader /EFI/Microsoft/Boot/ori_bootmgfw.efi
 }
 ```
+
 For the root thing... If it ain't `hd0,gpt1` or `hd1,gpt1`:
+
 - reboot to grub menue
 - press `c`
 - `ls` and you should see something like: `(hd0), (hd1,gpt1) ....`
