@@ -16,6 +16,10 @@ nav_order: 9
 ### Books To Read
 - [Insanely Simple](https://www.goodreads.com/book/show/13383957-insanely-simple)
 - [Why We Get Sick](https://www.goodreads.com/book/show/49207255-why-we-get-sick) - book on insulin
+- [Noise: A Flaw in Human Judgment](https://www.goodreads.com/en/book/show/55339408-noise)
+- [Nexus: A Brief History of Information Networks from the Stone Age to AI](https://www.goodreads.com/book/show/204927599-nexus?ref=rae_6)
+- [Competition Demystified: A Radically Simplified Approach to Business Strategy](https://www.goodreads.com/book/show/675146.Competition_Demystified?ref=rae_8)
+- [The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence](https://www.goodreads.com/book/show/241434373-the-infinity-machine?ref=rae_17)
 
 ### Blogs/Posts
 - [Michael Black's tips on writing paper](https://perceiving-systems.blog/en/post/writing-a-good-scientific-paper)
